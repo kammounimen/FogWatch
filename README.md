@@ -1,3 +1,7 @@
+
+
+
+
 # FogWatch : détection collaborative d'attaques SSH distribuées sur une architecture fog
 
 > Projet académique (FSEG, 3e année). Trois sites « fog » surveillent chacun leur trafic avec **Suricata**
@@ -24,11 +28,8 @@
 
 ## Démo vidéo
 
-<!--
-  Remplacer la ligne ci-dessous par l'URL obtenue en glissant la vidéo (.mp4) dans l'éditeur
-  du README sur github.com (elle ressemble à https://github.com/user-attachments/assets/xxxx).
-  L'URL seule sur sa ligne affiche un lecteur vidéo.
--->
+https://github.com/user-attachments/assets/8ea6d442-a85d-4d0d-99d3-46d711147b45
+
 *Vidéo à venir.*
 
 La vidéo montre, dans l'ordre : l'attaque lancée depuis la machine attaquante, chaque site qui ne voit
